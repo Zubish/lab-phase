@@ -3,23 +3,24 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>CNN Clone | Lab Phase</title>
+    <title>VisionEcho | Global News</title>
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
     <header class="site-header">
       <div class="topbar">
-        <a class="brand" href="#" aria-label="CNN Clone home">CNN</a>
+        <a class="brand" href="index.html" aria-label="VisionEcho home">VE</a>
         <button class="menu-button" type="button" aria-label="Open menu" aria-expanded="false">
           Menu
         </button>
         <nav class="primary-nav" aria-label="Primary navigation">
-          <a href="#story-grid" data-category="world">World</a>
-          <a href="#story-grid" data-category="politics">Politics</a>
-          <a href="#story-grid" data-category="business">Business</a>
-          <a href="#story-grid" data-category="tech">Tech</a>
-          <a href="#story-grid" data-category="sports">Sports</a>
-          <a href="#story-grid" data-category="entertainment">Entertainment</a>
+          <a href="world.html">World</a>
+          <a href="politics.html">Politics</a>
+          <a href="business.html">Business</a>
+          <a href="tech.html">Tech</a>
+          <a href="health.html">Health</a>
+          <a href="sports.html">Sports</a>
+          <a href="entertainment.html">Entertainment</a>
         </nav>
         <form class="search-form" role="search">
           <label for="search-input">Search</label>
@@ -27,8 +28,8 @@
         </form>
       </div>
       <div class="breaking-strip" aria-label="Breaking news">
-        <strong>Breaking News</strong>
-        <span id="ticker-text">Global leaders meet as markets watch new technology policies.</span>
+        <strong>VisionEcho Live</strong>
+        <span id="ticker-text">Global briefings update as verified reports move across the newsroom.</span>
         <span id="current-time"></span>
       </div>
     </header>
@@ -37,15 +38,15 @@
       <section class="lead-grid" aria-labelledby="top-stories">
         <div class="lead-story">
           <img
-            src="https://images.unsplash.com/photo-1495020689067-958852a7765e?auto=format&fit=crop&w=1200&q=80"
-            alt="Newspapers stacked on a table"
+            src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80"
+            alt="News cameras and microphones"
           />
           <div class="lead-copy">
             <p class="section-label">Top Story</p>
-            <h1 id="top-stories">World leaders outline plans for a fast-changing digital economy</h1>
+            <h1 id="top-stories">VisionEcho tracks the stories shaping a fast-moving world</h1>
             <p>
-              This sample headline anchors the clone with a bold image, strong hierarchy,
-              and a quick summary like a modern news homepage.
+              A streamlined homepage brings breaking reports, category feeds, video updates,
+              and searchable headlines into one clear news experience.
             </p>
           </div>
         </div>
@@ -53,15 +54,15 @@
         <aside class="headline-stack" aria-label="Latest headlines">
           <article>
             <p>Politics</p>
-            <h2>Lawmakers debate new funding package after late-night session</h2>
+            <h2>Leaders respond to pressure over public funding and services</h2>
           </article>
           <article>
             <p>Business</p>
-            <h2>Major companies prepare for a week of earnings reports</h2>
+            <h2>Markets watch fresh signals from technology and energy sectors</h2>
           </article>
           <article>
             <p>Health</p>
-            <h2>Researchers release new guidance on healthy daily routines</h2>
+            <h2>Health teams publish a new guide for community wellness</h2>
           </article>
         </aside>
       </section>
@@ -69,13 +70,14 @@
       <section class="controls-section" aria-label="Story filters">
         <div>
           <p class="section-label">Browse</p>
-          <h2>Explore the News</h2>
+          <h2>Explore VisionEcho</h2>
         </div>
         <div class="filter-row">
           <button class="filter active" type="button" data-category="all">All</button>
           <button class="filter" type="button" data-category="world">World</button>
           <button class="filter" type="button" data-category="business">Business</button>
           <button class="filter" type="button" data-category="tech">Tech</button>
+          <button class="filter" type="button" data-category="health">Health</button>
           <button class="filter" type="button" data-category="sports">Sports</button>
           <button class="filter" type="button" data-category="politics">Politics</button>
           <button class="filter" type="button" data-category="entertainment">Entertainment</button>
@@ -89,8 +91,8 @@
           <p class="section-label">Watch</p>
           <h2 id="watch-title">Featured Video</h2>
           <p>
-            A video-style module gives the page the feel of a full digital news site while
-            keeping this project simple and static.
+            Multimedia modules help VisionEcho present video reports and visual journalism
+            while keeping this school project lightweight and static.
           </p>
           <button id="subscribe-button" type="button">Subscribe</button>
         </div>
@@ -102,8 +104,8 @@
     </main>
 
     <footer class="site-footer">
-      <strong>CNN Clone</strong>
-      <span>Educational HTML, CSS, and JavaScript project.</span>
+      <strong>VisionEcho</strong>
+      <span>Educational HTML, CSS, and JavaScript news project.</span>
     </footer>
 
     <script src="script.js"></script>

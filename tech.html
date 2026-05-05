@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VisionEcho | Tech</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-section="tech">
+    <header class="site-header">
+      <div class="topbar">
+        <a class="brand" href="index.html" aria-label="VisionEcho home">VE</a>
+        <button class="menu-button" type="button" aria-label="Open menu" aria-expanded="false">Menu</button>
+        <nav class="primary-nav" aria-label="Primary navigation">
+          <a href="world.html">World</a>
+          <a href="politics.html">Politics</a>
+          <a href="business.html">Business</a>
+          <a href="tech.html" aria-current="page">Tech</a>
+          <a href="health.html">Health</a>
+          <a href="sports.html">Sports</a>
+          <a href="entertainment.html">Entertainment</a>
+        </nav>
+        <form class="search-form" role="search">
+          <label for="search-input">Search</label>
+          <input id="search-input" type="search" placeholder="Use homepage search" disabled />
+        </form>
+      </div>
+      <div class="breaking-strip" aria-label="Breaking news">
+        <strong>VisionEcho Live</strong>
+        <span id="ticker-text">Global briefings update as verified reports move across the newsroom.</span>
+        <span id="current-time"></span>
+      </div>
+    </header>
+    <main>
+      <section id="category-hero" class="category-hero"></section>
+      <section class="category-layout">
+        <div id="category-list" class="category-list" aria-live="polite"></div>
+        <aside class="archive-panel" aria-label="More headlines">
+          <p class="section-label">Archive</p>
+          <h2>More from VisionEcho</h2>
+          <ul id="archive-list"></ul>
+        </aside>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <strong>VisionEcho</strong>
+      <span>Educational HTML, CSS, and JavaScript news project.</span>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
