@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CNN Clone | Lab Phase</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="topbar">
+        <a class="brand" href="#" aria-label="CNN Clone home">CNN</a>
+        <button class="menu-button" type="button" aria-label="Open menu" aria-expanded="false">
+          Menu
+        </button>
+        <nav class="primary-nav" aria-label="Primary navigation">
+          <a href="#story-grid" data-category="world">World</a>
+          <a href="#story-grid" data-category="politics">Politics</a>
+          <a href="#story-grid" data-category="business">Business</a>
+          <a href="#story-grid" data-category="tech">Tech</a>
+          <a href="#story-grid" data-category="sports">Sports</a>
+          <a href="#story-grid" data-category="entertainment">Entertainment</a>
+        </nav>
+        <form class="search-form" role="search">
+          <label for="search-input">Search</label>
+          <input id="search-input" type="search" placeholder="Search headlines" />
+        </form>
+      </div>
+      <div class="breaking-strip" aria-label="Breaking news">
+        <strong>Breaking News</strong>
+        <span id="ticker-text">Global leaders meet as markets watch new technology policies.</span>
+        <span id="current-time"></span>
+      </div>
+    </header>
+
+    <main>
+      <section class="lead-grid" aria-labelledby="top-stories">
+        <div class="lead-story">
+          <img
+            src="https://images.unsplash.com/photo-1495020689067-958852a7765e?auto=format&fit=crop&w=1200&q=80"
+            alt="Newspapers stacked on a table"
+          />
+          <div class="lead-copy">
+            <p class="section-label">Top Story</p>
+            <h1 id="top-stories">World leaders outline plans for a fast-changing digital economy</h1>
+            <p>
+              This sample headline anchors the clone with a bold image, strong hierarchy,
+              and a quick summary like a modern news homepage.
+            </p>
+          </div>
+        </div>
+
+        <aside class="headline-stack" aria-label="Latest headlines">
+          <article>
+            <p>Politics</p>
+            <h2>Lawmakers debate new funding package after late-night session</h2>
+          </article>
+          <article>
+            <p>Business</p>
+            <h2>Major companies prepare for a week of earnings reports</h2>
+          </article>
+          <article>
+            <p>Health</p>
+            <h2>Researchers release new guidance on healthy daily routines</h2>
+          </article>
+        </aside>
+      </section>
+
+      <section class="controls-section" aria-label="Story filters">
+        <div>
+          <p class="section-label">Browse</p>
+          <h2>Explore the News</h2>
+        </div>
+        <div class="filter-row">
+          <button class="filter active" type="button" data-category="all">All</button>
+          <button class="filter" type="button" data-category="world">World</button>
+          <button class="filter" type="button" data-category="business">Business</button>
+          <button class="filter" type="button" data-category="tech">Tech</button>
+          <button class="filter" type="button" data-category="sports">Sports</button>
+          <button class="filter" type="button" data-category="politics">Politics</button>
+          <button class="filter" type="button" data-category="entertainment">Entertainment</button>
+        </div>
+      </section>
+
+      <section id="story-grid" class="story-grid" aria-live="polite"></section>
+
+      <section class="video-band" aria-labelledby="watch-title">
+        <div>
+          <p class="section-label">Watch</p>
+          <h2 id="watch-title">Featured Video</h2>
+          <p>
+            A video-style module gives the page the feel of a full digital news site while
+            keeping this project simple and static.
+          </p>
+          <button id="subscribe-button" type="button">Subscribe</button>
+        </div>
+        <img
+          src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80"
+          alt="News cameras and microphones"
+        />
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <strong>CNN Clone</strong>
+      <span>Educational HTML, CSS, and JavaScript project.</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
